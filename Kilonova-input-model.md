@@ -1,0 +1,1 @@
+`makeartismodelfromparticlegridmap -trajroot ../Trajectory_SFHo_long-radius-entropy -t 0.05 -dimensions 1 -outputpath my_artis_model`
