@@ -1,3 +1,12 @@
+# Map to grid
+Map ejectasnapshot.dat to ARTIS grid:
+
+`at maptogrid`
+
+This makes a file grid.dat
+
+
+# Nuclear data
 The Shared Google Drive must be mounted first at accessible at the path:
 
 `/Volumes/GoogleDrive/Shared drives/GSI NSM`
