@@ -11,9 +11,7 @@ Make ARTIS model files from grid.dat with
 
 
 # Nuclear data
-The Shared Google Drive must be mounted first at accessible at the path:
-
-`/Volumes/GoogleDrive/Shared drives/GSI NSM`
+The Shared Google Drive must be accessible.
 
 cd into `.../GoogleDrive/Shared drives/GSI NSM/Mergers/SFHo_long/SFHo_long_snapshot/` and run:
 
